@@ -1,0 +1,242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\application\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\application\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\application\\iproductsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\application\\iproductsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\application\\catalogfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\application\\catalogfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\application\\filereaders\\jsonreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\application\\filereaders\\jsonreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\application\\filereaders\\csvreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\application\\filereaders\\csvreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\application\\adapters\\jsonproductsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\application\\adapters\\jsonproductsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\application\\adapters\\csvproductsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\application\\adapters\\csvproductsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|c:\\users\\neven\\desktop\\ucheba\\trpo\\4_kurs\\prack11\\wpfapp1\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F6AD6D35-4D24-47B8-8E82-E60B9DA9B4B4}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:365008427:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\App.xaml",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\App.xaml*",
+              "RelativeToolTip": "WpfApp1\\App.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T01:00:02.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:58:50.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JsonReader.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\FileReaders\\JsonReader.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Application\\FileReaders\\JsonReader.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\FileReaders\\JsonReader.cs",
+              "RelativeToolTip": "WpfApp1\\Application\\FileReaders\\JsonReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:58:38.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CsvReader.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\FileReaders\\CsvReader.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Application\\FileReaders\\CsvReader.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\FileReaders\\CsvReader.cs",
+              "RelativeToolTip": "WpfApp1\\Application\\FileReaders\\CsvReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:58:35.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Pages\\MainPage.xaml*",
+              "RelativeToolTip": "WpfApp1\\Pages\\MainPage.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T00:55:36.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:51:48.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Models\\Products.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Models\\Products.cs",
+              "RelativeToolTip": "WpfApp1\\Models\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:51:46.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JsonProductSource.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\Adapters\\JsonProductSource.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Application\\Adapters\\JsonProductSource.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\Adapters\\JsonProductSource.cs",
+              "RelativeToolTip": "WpfApp1\\Application\\Adapters\\JsonProductSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:51:43.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CsvProductSource.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\Adapters\\CsvProductSource.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Application\\Adapters\\CsvProductSource.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\Adapters\\CsvProductSource.cs",
+              "RelativeToolTip": "WpfApp1\\Application\\Adapters\\CsvProductSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:51:38.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductList.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\ProductList.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Application\\ProductList.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\ProductList.cs",
+              "RelativeToolTip": "WpfApp1\\Application\\ProductList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:51:33.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductSource.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\IProductSource.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Application\\IProductSource.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\IProductSource.cs",
+              "RelativeToolTip": "WpfApp1\\Application\\IProductSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:51:32.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CatalogFacade.cs",
+              "DocumentMoniker": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\CatalogFacade.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Application\\CatalogFacade.cs",
+              "ToolTip": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\Application\\CatalogFacade.cs*",
+              "RelativeToolTip": "WpfApp1\\Application\\CatalogFacade.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:51:19.989Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Gl3mjlW2qBc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Neven\\Desktop\\Ucheba\\TRPO\\4_kurs\\prack11\\WpfApp1\\WpfApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Neven\\.nuget\\packages\\materialdesigncolors\\5.4.0\\materialdesigncolors.5.4.0.nupkg.sha512",
+    "C:\\Users\\Neven\\.nuget\\packages\\materialdesignthemes\\5.4.0\\materialdesignthemes.5.4.0.nupkg.sha512",
+    "C:\\Users\\Neven\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.142\\microsoft.xaml.behaviors.wpf.1.1.142.nupkg.sha512"
+  ],
+  "logs": []
+}
